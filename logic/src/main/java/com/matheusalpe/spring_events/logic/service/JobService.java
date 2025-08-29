@@ -2,8 +2,6 @@ package com.matheusalpe.spring_events.logic.service;
 
 import com.matheusalpe.spring_events.logic.model.Job;
 
-import java.lang.reflect.Type;
-
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;

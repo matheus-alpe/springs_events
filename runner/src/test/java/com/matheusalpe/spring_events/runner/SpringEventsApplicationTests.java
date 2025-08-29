@@ -3,7 +3,7 @@ package com.matheusalpe.spring_events.runner;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
-@SpringBootTest
+@SpringBootTest(classes = SpringEventsApplication.class)
 class SpringEventsApplicationTests {
 
 	@Test
